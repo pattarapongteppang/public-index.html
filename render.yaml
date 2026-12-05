@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: thai-dub-ai
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: ELEVENLABS_API_KEY
+        sync: false
+      - key: NODE_VERSION
+        value: 20
